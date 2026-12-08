@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090807">
+  <meta name="description" content="THE JAYA — A Legend of Nusantara. Jelajahi karakter, kerajaan, dan kisah dari Vanna Production.">
+  <title>THE JAYA — A Legend of Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="THE JAYA home"><span class="brand-mark">✥</span><span>THE <b>JAYA</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#characters">Characters</a>
+      <a href="#kingdoms">Kingdoms</a>
+      <a href="#factions">Factions</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-order" href="https://wa.me/6289671966047?text=Halo%2C%20saya%20tertarik%20untuk%20pre-order%20novel%20THE%20JAYA." target="_blank" rel="noopener">Pre-order <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-art" role="img" aria-label="Ilustrasi konsep dunia fantasi kerajaan Nusantara"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">VANNA PRODUCTION PRESENTS</p>
+        <h1>THE <span>JAYA</span></h1>
+        <p class="hero-subtitle">A LEGEND OF NUSANTARA</p>
+        <div class="gold-rule"><i></i></div>
+        <p class="hero-copy">Sebuah kisah tentang kehormatan, cinta, dan perjuangan di tanah Nusantara.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#characters">Jelajahi Karakter <span>→</span></a>
+          <a class="button button-outline" href="#kingdoms">Jelajahi Kerajaan</a>
+        </div>
+      </div>
+      <div class="hero-quote"></div>
+      <div class="hero-stamp">NUSANTARA<br><b>ETERNAL LEGACY</b></div>
+    </section>
+
+    <section class="section intro-strip">
+      <div><span class="eyebrow">ENTER THE WORLD</span><h2>Legenda yang <em>terus hidup.</em></h2></div>
+      <p>Kenali sosok-sosok yang membentuk perjalanan THE JAYA. Setiap tokoh memiliki kisah, tujuan, dan rahasia masing-masing.</p>
+    </section>
+
+    <section class="section" id="characters">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PEOPLE BEHIND THE LEGEND</p><h2>THE <em>CHARACTERS</em></h2></div>
+        <span class="section-index">01 / 04</span>
+      </div>
+      <figure class="official-cast-poster">
+        <img src="assets/baground2.jpg" alt="Poster pemeran THE JAYA: Sanjaya, Rara, Aji, Jalu, Manusia Kerdil, dan Perampok Bertopeng">
+        <figcaption>THE JAYA · VISUAL REFERENCE</figcaption>
+      </figure>
+      <div class="filter-row" role="group" aria-label="Filter karakter">
+        <button class="filter active" data-filter="all">Semua</button>
+        <button class="filter" data-filter="utama">Tokoh utama</button>
+        <button class="filter" data-filter="pendukung">Pendukung</button>
+        <button class="filter" data-filter="kerajaan">Kerajaan</button>
+        <button class="filter" data-filter="kelompok">Kelompok</button>
+      </div>
+      <div class="character-grid" id="characterGrid">
+        <button class="character-card featured" data-category="utama" data-name="Arya Sanjaya" data-role="Tokoh utama · Sang pengembara" data-desc="Dibesarkan oleh kakeknya di sebuah pondok dekat hutan pegunungan. Perjalanan Sanjaya perlahan membuka rahasia pusaka, asal-usul, dan takdir keluarganya." data-detail="Senjata: pusaka warisan ayah | Ciri penting: mata kiri berubah kuning pada perjalanan musim kedua.">
+          <span class="card-art art-sanjaya"></span><span class="card-meta">TOKOH UTAMA</span><strong>ARYA SANJAYA</strong><small>Sang pengembara</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card" data-category="utama" data-name="Putri Wardana (Rara)" data-role="Tokoh utama · Putri Kerajaan Barat" data-desc="Putri Wardana dikenal sebagai Rara. Ia tumbuh di lingkungan istana, mempelajari tari, aksara, kisah leluhur, dan diam-diam mengasah kemampuan memanah." data-detail="Asal: Kerajaan Barat | Keahlian: memanah | Sifat: anggun, ingin tahu, dan berani.">
+          <span class="card-art art-rara"></span><span class="card-meta">TOKOH UTAMA</span><strong>PUTRI WARDANA</strong><small>Rara · Putri Kerajaan Barat</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card" data-category="pendukung" data-name="Aji" data-role="Sahabat Sanjaya" data-desc="Salah satu sahabat Sanjaya yang ikut mewarnai perjalanan mereka. Aji dikenal sebagai bagian dari lingkaran terdekat Sanjaya." data-detail="Kelompok: sahabat Sanjaya | Detail kemampuan dan latar belakang dapat dilengkapi kemudian.">
+          <span class="card-art art-aji"></span><span class="card-meta">PENDUKUNG</span><strong>AJI</strong><small>Sahabat seperjalanan</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card" data-category="pendukung" data-name="Jalu" data-role="Sahabat Sanjaya" data-desc="Sahabat Sanjaya yang hadir dalam perjalanan dan konflik yang semakin besar." data-detail="Kelompok: sahabat Sanjaya | Detail kemampuan dan latar belakang dapat dilengkapi kemudian.">
+          <span class="card-art art-jalu"></span><span class="card-meta">PENDUKUNG</span><strong>JALU</strong><small>Sahabat seperjalanan</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card" data-category="kerajaan" data-name="Panuntun" data-role="Guru dan pembimbing di lingkungan istana" data-desc="Panuntun mengajarkan anak-anak pendapa tentang gerak tari Jawa, hiasan batik, kisah leluhur, dan aksara." data-detail="Peran: pendidik di lingkungan istana | Hubungan: pembimbing Putri Wardana.">
+          <span class="card-art art-panuntun"></span><span class="card-meta">TOKOH KERAJAAN</span><strong>PANUNTUN</strong><small>Guru dan pembimbing</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card" data-category="kerajaan" data-name="Raja dan Keluarga Kerajaan" data-role="Tokoh-tokoh istana" data-desc="Halaman ini menjadi tempat pengenalan raja, keluarga kerajaan, dan para petinggi yang terlibat dalam konflik antarkerajaan." data-detail="Tokoh dan detail spesifik akan ditambahkan mengikuti naskah final THE JAYA.">
+          <span class="card-art art-royal"></span><span class="card-meta">KERAJAAN</span><strong>KELUARGA KERAJAAN</strong><small>Para penguasa dan bangsawan</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card wide-card" data-category="kelompok" data-name="Manusia Bertopeng" data-role="Kelompok antagonis · Empat personel" data-desc="Kelompok misterius beranggotakan empat orang. Mereka mengenakan jubah hitam dan topeng berhias ukiran emas, bergerak dalam bayang-bayang dan terlibat dalam ancaman terhadap dua wilayah." data-detail="Jumlah anggota: 4 | Penampilan: jubah hitam dan topeng emas berukir | Identitas tiap personel dapat dibuka sebagai profil tersendiri.">
+          <span class="card-art art-masked"></span><span class="card-meta">KELOMPOK ANTAGONIS · 4 PERSONEL</span><strong>MANUSIA BERTOPENG</strong><small>Rahasia di balik topeng</small><span class="view-link">LIHAT KELOMPOK ↗</span>
+        </button>
+        <button class="character-card wide-card" data-category="kelompok" data-name="Manusia Kerdil" data-role="Kelompok sekutu · Lima personel" data-desc="Kelompok yang terdiri dari lima anggota bertubuh pendek. Pemimpinnya menggunakan crossbow, sementara anggota lain memiliki senjata yang berbeda." data-detail="Jumlah anggota: 5 | Senjata pemimpin: crossbow | Anggota lain: kapak, busur, tombak, dan keris/belati. Seluruh anggota digambarkan bertubuh pendek.">
+          <span class="card-art art-dwarf"></span><span class="card-meta">KELOMPOK SEKUTU · 5 PERSONEL</span><strong>MANUSIA KERDIL</strong><small>Lima petarung dengan keahlian berbeda</small><span class="view-link">LIHAT KELOMPOK ↗</span>
+        </button>
+        <button class="character-card" data-category="pendukung" data-name="Kakek Sanjaya" data-role="Pengasuh Sanjaya" data-desc="Sosok yang membesarkan Sanjaya di pondok dekat hutan pegunungan dan menjaga rahasia masa lalunya." data-detail="Peran penting dalam masa kecil Sanjaya dan rahasia pusaka keluarga.">
+          <span class="card-art art-elder"></span><span class="card-meta">PENDUKUNG</span><strong>KAKEK SANJAYA</strong><small>Penjaga rahasia masa lalu</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+        <button class="character-card" data-category="kerajaan" data-name="Para Prajurit Kerajaan" data-role="Pasukan kerajaan" data-desc="Para prajurit yang menjaga wilayah dan menjadi bagian dari konflik besar antarkerajaan." data-detail="Rincian pasukan dan tokoh komandan akan ditambahkan sesuai perkembangan naskah.">
+          <span class="card-art art-warriors"></span><span class="card-meta">KERAJAAN</span><strong>PRAJURIT KERAJAAN</strong><small>Penjaga wilayah</small><span class="view-link">LIHAT PROFIL ↗</span>
+        </button>
+      </div>
+      <p class="note">Catatan: daftar ini memuat tokoh dan kelompok yang sudah diperkenalkan. Tokoh tambahan dapat ditambahkan tanpa mengubah struktur website.</p>
+    </section>
+
+    <section class="kingdom-band" id="kingdoms">
+      <div class="section section-heading">
+        <div><p class="eyebrow">THREE KINGDOMS · ONE NUSANTARA</p><h2>THE <em>KINGDOMS</em></h2></div><span class="section-index">02 / 04</span>
+      </div>
+      <div class="kingdom-grid">
+        <article class="kingdom-card"><div class="kingdom-image west"></div><h3>KERajaan BARAT</h3><p>Tempat asal Putri Wardana.</p></article>
+        <article class="kingdom-card"><div class="kingdom-image north"></div><h3>KERajaan UTARA</h3><p>Salah satu kekuatan dalam konflik antarkerajaan.</p></article>
+        <article class="kingdom-card"><div class="kingdom-image south"></div><h3>KERajaan SELATAN</h3><p>Bagian dari peta kekuatan Nusantara.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="factions">
+      <div class="section-heading"><div><p class="eyebrow">GROUPS THAT SHAPE THE JOURNEY</p><h2>FACTIONS & <em>ALLIANCES</em></h2></div><span class="section-index">03 / 04</span></div>
+      <div class="faction-grid">
+        <article class="faction-card"><div class="faction-symbol">♜</div><div><span class="eyebrow">ANTAGONIST GROUP</span><h3>MANUSIA BERTOPENG</h3><p>Empat sosok berjubah hitam dengan topeng berukir emas.</p></div></article>
+        <article class="faction-card"><div class="faction-symbol">⚔</div><div><span class="eyebrow">ALLIANCE GROUP</span><h3>MANUSIA KERDIL</h3><p>Lima petarung bertubuh pendek dengan senjata dan keahlian berbeda.</p></div></article>
+      </div>
+    </section>
+
+    <section class="preorder-section" id="preorder">
+      <div class="preorder-copy"><p class="eyebrow">THE NOVEL · VANNA PRODUCTION</p><h2>Jadilah bagian dari<br><em>legenda Nusantara.</em></h2><p>Ingin memiliki novel THE JAYA? Hubungi kami melalui WhatsApp untuk menanyakan ketersediaan dan detail pemesanan.</p><a class="button button-gold" href="https://wa.me/6289671966047?text=Halo%2C%20saya%20tertarik%20untuk%20pre-order%20novel%20THE%20JAYA.%20Mohon%20informasi%20pemesanan." target="_blank" rel="noopener">Pre-order via WhatsApp ↗</a><small>WhatsApp: +62 896-7196-6047</small></div>
+      <div class="book-art"><div class="book-cover"><span>VANNA PRODUCTION</span><b>THE<br>JAYA</b><i>A LEGEND OF NUSANTARA</i><div class="book-sun">✥</div></div></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div><p class="eyebrow">ABOUT THE PROJECT</p><h2>THE JAYA <em>UNIVERSE</em></h2></div>
+      <p>THE JAYA adalah kisah fiksi berlatar dunia kerajaan Nusantara, mengisahkan perjalanan, kehormatan, rahasia leluhur, cinta, dan pergolakan kekuasaan. Sebuah karya cerita dari VANNA PRODUCTION.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">✥</span><span>THE <b>JAYA</b></span></a>
+    <p>VANNA PRODUCTION<br><small>A LEGEND THAT LIVES FOREVER</small></p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#characters">Characters</a><a href="#kingdoms">Kingdoms</a><a href="#factions">Factions</a><a href="#about">About</a></div>
+    <span class="copyright">© <span id="year"></span> VANNA PRODUCTION</span>
+  </footer>
+
+  <div class="modal" id="characterModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      <p class="eyebrow" id="modalRole"></p><h2 id="modalName"></h2><p id="modalDesc"></p><div class="modal-detail" id="modalDetail"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
